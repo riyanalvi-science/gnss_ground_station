@@ -1,0 +1,26 @@
+{
+  "session_directory": "sessions/2026-12-09_15-22-22_UTC_Guwahati",
+  "mode": "sim",
+  "station": "Guwahati",
+  "total_epochs": 144,
+  "unique_prns_observed": [
+    2,
+    5,
+    8,
+    10,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    29,
+    31
+  ],
+  "median_lat_deg": 26.1445,
+  "median_lon_deg": 91.73617,
+  "mean_active_sats": 5.36,
+  "mean_computed_pdop": 4.94,
+  "min_computed_pdop": 2.384,
+  "mean_cn0_dbhz": 45.09
+}
